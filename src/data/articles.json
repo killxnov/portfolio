@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "neroleague",
+    "title": "NeroLeague",
+    "category": "Aplicações",
+    "date": "Projeto de cliente",
+    "minutes": 0,
+    "description": "Aplicação complementar para League of Legends que acompanha o cliente do jogo e sincroniza dados com uma interface web em tempo real.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "O NeroLeague conecta o cliente de League of Legends a uma interface aberta no navegador. O aplicativo acompanha os eventos do cliente local e disponibiliza informações da sessão por meio de um servidor na rede local.",
+          "A proposta é tornar os dados da partida mais acessíveis enquanto o jogo está aberto, sem interromper a experiência. A interface recebe atualizações em tempo real e mantém a comunicação restrita ao ambiente local do usuário.",
+          "A arquitetura reúne um aplicativo desktop, um serviço local e uma interface web. Essa divisão organiza a leitura do cliente, a distribuição dos eventos e a apresentação dos dados em cada camada do projeto."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "O aplicativo desktop usa Electron, Node.js e TypeScript. O serviço local é construído com Express e Socket.IO, que transmite as atualizações entre o cliente do jogo e a interface.",
+          "A interface web utiliza React, Vite e TypeScript, com Tailwind CSS e Framer Motion para composição visual e transições."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rbm-saneamento",
+    "title": "RBM Saneamento",
+    "category": "Sites",
+    "date": "Projeto de cliente",
+    "url": "https://rbm-saneamento.vercel.app",
+    "minutes": 0,
+    "description": "Site institucional para uma empresa de saneamento de Viamão, com apresentação dos serviços e caminho rápido para solicitar orçamento.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "O site da RBM Saneamento apresenta os serviços da empresa e ajuda moradores e pequenos negócios de Viamão a encontrar atendimento para necessidades hidráulicas e de saneamento.",
+          "A navegação organiza as informações sobre os serviços e conduz o visitante ao pedido de orçamento. O formulário valida os dados, oferece busca de CEP e encaminha o contato para o WhatsApp, reduzindo etapas entre a pesquisa e a conversa com a equipe.",
+          "O projeto prioriza uma leitura direta: explicar o que a empresa faz, facilitar o envio das informações e deixar evidente como continuar o atendimento."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "Desenvolvido com Next.js, React, TypeScript e Tailwind CSS. O formulário reúne validação dos campos, consulta de endereço por CEP e integração com o WhatsApp.",
+          "A versão publicada está disponível no endereço abaixo."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rotelli-massas",
+    "title": "Rotelli Massas",
+    "category": "E-commerce",
+    "date": "Projeto de cliente",
+    "minutes": 0,
+    "description": "Vitrine digital para massas artesanais, com catálogo de produtos, carrinho persistente e pedido finalizado pelo WhatsApp.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "O Rotelli Massas apresenta uma marca de massas artesanais por meio de uma vitrine digital que coloca os produtos no centro da experiência. A página reúne apresentação da marca e acesso ao catálogo em uma navegação simples.",
+          "No catálogo, a pessoa escolhe os itens e monta o pedido em um carrinho que preserva sua seleção durante a navegação. Ao finalizar, o resumo segue para o WhatsApp, onde o atendimento pode continuar diretamente com a loja.",
+          "O fluxo conecta descoberta, escolha e contato sem exigir uma etapa de pagamento dentro do site. Assim, a marca mantém o atendimento pessoal e oferece um caminho claro para consultar e pedir os produtos."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "Construído com HTML, CSS e JavaScript. O catálogo e o carrinho são controlados no navegador, e a finalização prepara o pedido para envio pelo WhatsApp.",
+          "O layout responsivo mantém os produtos e as ações principais acessíveis em diferentes larguras de tela."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "maranata-auto-center",
+    "title": "Maranata Auto Center",
+    "category": "Sites",
+    "date": "Projeto de cliente",
+    "url": "https://maranata-auto-center.vercel.app",
+    "minutes": 0,
+    "description": "Site institucional para oficina automotiva, estruturado para apresentar serviços, peças e informações de atendimento.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "O projeto do Maranata Auto Center organiza a presença digital de uma oficina automotiva e ajuda motoristas a entender o que o estabelecimento oferece antes de entrar em contato.",
+          "A página reúne apresentação da oficina, serviços, informações sobre peças e caminhos de contato. A seção de localização ajuda o visitante a planejar uma visita e encontrar o estabelecimento.",
+          "A estrutura prioriza tarefas práticas: conhecer a oficina, conferir os serviços relevantes e pedir um orçamento. A composição responsiva mantém essas informações claras em telas de diferentes tamanhos."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "Desenvolvido com Next.js, React e TypeScript. As seções da página organizam conteúdo, serviços, formas de contato e localização.",
+          "A estrutura está preparada para receber o endereço e os canais oficiais da oficina quando forem definidos."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cafeteria",
+    "title": "Cafeteria",
+    "category": "Sites",
+    "date": "Projeto de cliente",
+    "minutes": 0,
+    "description": "Landing page responsiva para cafeteria, com identidade acolhedora, apresentação dos produtos e navegação direta.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "Este projeto explora uma presença digital para cafeteria, com uma página de entrada que apresenta a identidade da marca e convida o visitante a conhecer seus produtos.",
+          "A hierarquia visual conduz a leitura da mensagem principal para as informações da cafeteria. A navegação mantém os caminhos importantes fáceis de encontrar, sem competir com o conteúdo.",
+          "O layout foi pensado para se adaptar a telas menores e maiores, preservando a legibilidade e o foco nos elementos essenciais da experiência."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "Implementado com HTML, CSS e JavaScript, usando estrutura leve e componentes visuais próprios.",
+          "O projeto trabalha responsividade, hierarquia tipográfica e interações pontuais para criar uma experiência direta."
+        ]
+      }
+    ]
+  }
+]

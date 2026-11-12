@@ -1,0 +1,13 @@
+David, Michelangelo — Scan the World / Statens Museum for Kunst (SMK).
+Public-domain sculpture and digital scan.
+Source: https://artsandculture.google.com/asset/david-michelangelo-scan-the-world/OQFTUx79zTp0sw
+SMK's public-domain dedication for its sculpture scans:
+https://blog.smk.dk/scanning-smk-one-sculpture-at-a-time
+
+Adaptations in this local study: spatial reduction of the scan, bust crop,
+independently generated fabric surfaces, lighting, shaders and animation.
+The original scan is preserved in qa/source/david-scan.glb, outside public/.
+Regenerate derived meshes with node scripts/prepare-sculpture.mjs.
+
+No Paligan cloth meshes, simulation sequences, fonts or JavaScript bundles
+are included. The models here do not imply endorsement by SMK or Scan the World.

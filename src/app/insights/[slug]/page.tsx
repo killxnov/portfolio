@@ -1,0 +1,102 @@
+import { notFound } from "next/navigation";
+import Link from "next/link";
+import { articles, ArticleIndex, categorySlug } from "@/components/insights";
+import { TextLink } from "@/components/ui";
+export function generateStaticParams() {
+  return articles.map((a) => ({ slug: a.slug }));
+}
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  return {
+    title: articles.find((a) => a.slug === slug)?.title || "Projeto",
+  };
+}
+export default async function Page({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const article = articles.find((a) => a.slug === slug);
+  if (!article) notFound();
+  const next = articles[(articles.indexOf(article) + 1) % articles.length];
+  return (
+    <article>
+      <div id="top" />
+      <header className="editorial-hero">
+        <div className="editorial-meta mono">
+          <Link href="/insights">Projetos</Link>
+          <span>{article.date}</span>
+          <span>Projeto de cliente · GitHub</span>
+          <Link href={`/insights/category/${categorySlug(article.category)}`}>
+            {article.category}
+          </Link>
+        </div>
+        <div>
+          <h1 className="editorial-title">{article.title}</h1>
+          <p className="article-local-note">
+            Projeto de cliente · código-fonte e detalhes no GitHub.{" "}
+            <a href={`https://github.com/killxnov/${slug}`}>
+              Ver repositório ↗
+            </a>
+          </p>
+        </div>
+      </header>
+      <div className="editorial-body">
+        <div className="editorial-row">
+          <nav className="toc mono" aria-label="Conteúdo do projeto">
+            <p>Neste projeto</p>
+            {article.sections.map((s, i) => (
+              <a key={s.id} href={`#${s.id}`}>
+                {String(i + 1).padStart(2, "0")} &nbsp; {s.heading}
+              </a>
+            ))}
+          </nav>
+          <div className="editorial-content">
+            <p className="editorial-intro">{article.description}</p>
+            {article.sections.map((s) => (
+              <section key={s.id} className="article-section" id={s.id}>
+                <h2>{s.heading}</h2>
+                {s.paragraphs.map((p, i) => (
+                  <p key={i} className="body-copy">
+                    {p}
+                  </p>
+                ))}
+              </section>
+            ))}
+            <div className="article-share">
+              {article.url && (
+                <TextLink href={article.url}>
+                  {article.url.replace(/^https?:\/\//, "")}
+                </TextLink>
+              )}
+              <TextLink href="mailto:danielbatistads89@gmail.com">
+                danielbatistads89@gmail.com
+              </TextLink>
+            </div>
+            <div className="article-next">
+              <p className="mono">Próximo projeto</p>
+              <h2>
+                <Link href={`/insights/${next.slug}`}>{next.title}</Link>
+              </h2>
+              <p className="body-copy">{next.description}</p>
+            </div>
+            <ArticleIndex
+              limit={4}
+              items={articles
+                .filter((a) => a.slug !== slug && a.slug !== next.slug)
+                .slice(0, 3)}
+            />
+            <div className="align-right">
+              <TextLink href="/insights">Todos os projetos</TextLink>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
