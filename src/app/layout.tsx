@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Portfólio de Daniel Batista dos Santos, desenvolvedor de Viamão, RS. Projetos web e sistemas conectados.",
 };
 
-const themeScript = `try{var t=localStorage.getItem('paligan-study-theme')||'light';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}catch{}`;
+const themeScript = `try{var t=localStorage.getItem('daniel-portfolio-theme')||'light';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}catch{}`;
 
 export default function RootLayout({
   children,
@@ -46,4 +46,3 @@ export default function RootLayout({
     </html>
   );
 }
-

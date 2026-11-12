@@ -66,11 +66,10 @@ test("All local links resolve and all in-page anchors exist", async () => {
   }
   assert.ok(checked.size >= 25);
 });
-test("Portal excludes authentication and financial collection", () => {
+test("Contact page shows Daniel's contact details", () => {
   const { body } = pages.get("/portal");
-  assert.match(body, /Demonstration only/);
-  assert.doesNotMatch(body, /<form\b|<input\b|type="password"/);
-  assert.doesNotMatch(body, /portal\.paligan\.com\/app\/login/);
+  assert.match(body, /danielbatistads89@gmail\.com/);
+  assert.match(body, /5551995225470/);
 });
 test("Local media and fonts are available", async () => {
   for (const path of [

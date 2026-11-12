@@ -1,5 +1,4 @@
 // Public-domain Scan the World/SMK scan. Geometry reduction and veil generated here.
-// No Paligan geometry, animation data or shaders are used.
 import fs from "node:fs";
 import * as T from "three";
 import { MeshBVH, acceleratedRaycast } from "three-mesh-bvh";

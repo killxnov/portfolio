@@ -151,7 +151,7 @@ function ThemeSwitch() {
     function sync() {
       let saved = "light";
       try {
-        saved = localStorage.getItem("paligan-study-theme") || "light";
+        saved = localStorage.getItem("daniel-portfolio-theme") || "light";
       } catch {}
       setTheme(saved);
       document.documentElement.dataset.theme =
@@ -164,18 +164,18 @@ function ThemeSwitch() {
     sync();
     const media = matchMedia("(prefers-color-scheme: dark)");
     media.addEventListener("change", sync);
-    addEventListener("paligan-theme", sync);
+    addEventListener("daniel-theme-change", sync);
     addEventListener("storage", sync);
     return () => {
       media.removeEventListener("change", sync);
-      removeEventListener("paligan-theme", sync);
+      removeEventListener("daniel-theme-change", sync);
       removeEventListener("storage", sync);
     };
   }, []);
   function choose(value: string) {
     try {
-      localStorage.setItem("paligan-study-theme", value);
-      dispatchEvent(new Event("paligan-theme"));
+      localStorage.setItem("daniel-portfolio-theme", value);
+      dispatchEvent(new Event("daniel-theme-change"));
     } catch {
       setTheme(value);
       document.documentElement.setAttribute(
@@ -264,4 +264,3 @@ export function Footer() {
     </footer>
   );
 }
-
