@@ -50,6 +50,32 @@
     ]
   },
   {
+    "slug": "xsm",
+    "title": "XSM",
+    "category": "Aplicações",
+    "date": "Aplicativo para Windows",
+    "minutes": 0,
+    "description": "Monitor de câmeras IP para Windows. Reúne transmissões RTSP da rede local em uma grade e permite ampliar uma câmera para acompanhar a imagem em detalhe.",
+    "sections": [
+      {
+        "heading": "Como funciona",
+        "id": "como-funciona",
+        "paragraphs": [
+          "No XSM, a pessoa cadastra suas câmeras e escolhe quantas colunas quer ver no monitor. Cada transmissão tem controles para pausar, reconectar e ampliar a imagem. O aplicativo guarda o tema, o número de colunas e o enquadramento para a próxima sessão.",
+          "Há três perfis de transmissão e três temas de interface: preto, grafite e claro. A interface e os ícones acompanham a instalação, então o monitor pode ser usado mesmo quando a rede das câmeras está sem acesso à internet."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "A interface desktop usa Electron. Um serviço local em Python com OpenCV decodifica cada transmissão e disponibiliza o quadro mais recente em JPEG. Quando a câmera produz imagens mais rápido do que a interface consegue exibir, o serviço descarta os quadros excedentes para evitar que o monitor acumule atraso.",
+          "A grade solicita imagens apenas das câmeras visíveis e interrompe os pedidos quando a janela está oculta ou o monitor está pausado. O instalador para Windows inclui o serviço Python e o OpenCV, de modo que a pessoa pode abrir o aplicativo sem instalar essas ferramentas à parte."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "neroleague",
     "title": "NeroLeague",
     "category": "Aplicações",

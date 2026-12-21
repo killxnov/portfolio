@@ -69,7 +69,7 @@ export function ArticleIndex({
             </div>
             <span className="mono row-date">
               {a.date}
-              <span className="row-category">{a.minutes ? `${a.minutes} min` : "GitHub"}</span>
+              <span className="row-category">{a.minutes ? `${a.minutes} min` : a.slug === "xsm" ? "RTSP" : "GitHub"}</span>
             </span>
           </Link>
         </HoverPreview>
