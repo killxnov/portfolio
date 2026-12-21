@@ -162,7 +162,7 @@ export function Home() {
             {
               label: "Ferramentas",
               title: "Ecossistema de desenvolvimento",
-              body: "Git · GitHub · APIs · Deploy",
+              body: "Git · GitHub · Supabase · APIs · Vercel · ChatGPT e Codex",
             },
           ]}
         />
@@ -199,6 +199,7 @@ export function Home() {
             Entendo o objetivo e o público, organizo as prioridades e escolho
             uma solução adequada. Desenvolvo em etapas, valido os fluxos e
             cuido do acabamento para que o resultado seja simples de usar e evoluir.
+            Uso IA como apoio à pesquisa, à documentação e à revisão de código, com validação das decisões e dos resultados.
             
           </p>
         </div>

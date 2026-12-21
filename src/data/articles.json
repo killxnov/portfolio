@@ -3,7 +3,7 @@
     "slug": "dwya",
     "title": "dwya.lat",
     "category": "Produto digital",
-    "date": "Projeto autoral",
+    "date": "Projeto autoral principal",
     "url": "https://dwya.lat",
     "repository": "https://github.com/killxnov/dwya",
     "minutes": 0,
@@ -50,59 +50,6 @@
     ]
   },
   {
-    "slug": "xsm",
-    "title": "XSM",
-    "category": "Aplicações",
-    "date": "Aplicativo para Windows",
-    "minutes": 0,
-    "description": "Monitor de câmeras IP para Windows. Reúne transmissões RTSP da rede local em uma grade e permite ampliar uma câmera para acompanhar a imagem em detalhe.",
-    "sections": [
-      {
-        "heading": "Como funciona",
-        "id": "como-funciona",
-        "paragraphs": [
-          "No XSM, a pessoa cadastra suas câmeras e escolhe quantas colunas quer ver no monitor. Cada transmissão tem controles para pausar, reconectar e ampliar a imagem. O aplicativo guarda o tema, o número de colunas e o enquadramento para a próxima sessão.",
-          "Há três perfis de transmissão e três temas de interface: preto, grafite e claro. A interface e os ícones acompanham a instalação, então o monitor pode ser usado mesmo quando a rede das câmeras está sem acesso à internet."
-        ]
-      },
-      {
-        "heading": "Tecnologias e implementação",
-        "id": "tecnologias",
-        "paragraphs": [
-          "A interface desktop usa Electron. Um serviço local em Python com OpenCV decodifica cada transmissão e disponibiliza o quadro mais recente em JPEG. Quando a câmera produz imagens mais rápido do que a interface consegue exibir, o serviço descarta os quadros excedentes para evitar que o monitor acumule atraso.",
-          "A grade solicita imagens apenas das câmeras visíveis e interrompe os pedidos quando a janela está oculta ou o monitor está pausado. O instalador para Windows inclui o serviço Python e o OpenCV, de modo que a pessoa pode abrir o aplicativo sem instalar essas ferramentas à parte."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "neroleague",
-    "title": "NeroLeague",
-    "category": "Aplicações",
-    "date": "Projeto de cliente",
-    "minutes": 0,
-    "description": "Aplicação complementar para League of Legends que acompanha o cliente do jogo e sincroniza dados com uma interface web em tempo real.",
-    "sections": [
-      {
-        "heading": "Sobre o projeto",
-        "id": "sobre-o-projeto",
-        "paragraphs": [
-          "O NeroLeague conecta o cliente de League of Legends a uma interface aberta no navegador. O aplicativo acompanha os eventos do cliente local e disponibiliza informações da sessão por meio de um servidor na rede local.",
-          "A proposta é tornar os dados da partida mais acessíveis enquanto o jogo está aberto, sem interromper a experiência. A interface recebe atualizações em tempo real e mantém a comunicação restrita ao ambiente local do usuário.",
-          "A arquitetura reúne um aplicativo desktop, um serviço local e uma interface web. Essa divisão organiza a leitura do cliente, a distribuição dos eventos e a apresentação dos dados em cada camada do projeto."
-        ]
-      },
-      {
-        "heading": "Tecnologias e implementação",
-        "id": "tecnologias",
-        "paragraphs": [
-          "O aplicativo desktop usa Electron, Node.js e TypeScript. O serviço local é construído com Express e Socket.IO, que transmite as atualizações entre o cliente do jogo e a interface.",
-          "A interface web utiliza React, Vite e TypeScript, com Tailwind CSS e Framer Motion para composição visual e transições."
-        ]
-      }
-    ]
-  },
-  {
     "slug": "rbm-saneamento",
     "title": "RBM Saneamento",
     "category": "Sites",
@@ -128,31 +75,85 @@
           "A versão publicada está disponível no endereço abaixo."
         ]
       }
+    ],
+    "repository": "https://github.com/killxnov/rbm-saneamento"
+  },
+  {
+    "slug": "rubem-do-saneamento",
+    "title": "Rubem do Saneamento",
+    "category": "Produto digital",
+    "date": "Em desenvolvimento",
+    "minutes": 0,
+    "description": "Portal político em desenvolvimento, com acesso restrito a usuários cadastrados e arquitetura de autenticação planejada com Supabase e JWS.",
+    "sections": [
+      {
+        "paragraphs": [
+          "O projeto propõe um portal político com uma área de acesso restrito. A experiência está sendo estruturada para permitir o cadastro, o login e o acesso a conteúdos e funcionalidades conforme as permissões de cada usuário.",
+          "O desenvolvimento está em andamento, com foco nos fluxos de autenticação e na organização das áreas protegidas."
+        ],
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto"
+      },
+      {
+        "paragraphs": [
+          "A arquitetura prevista utiliza Supabase para autenticação e persistência de dados, com JWS para assinatura e verificação de tokens.",
+          "As próximas etapas incluem validação das sessões, definição das permissões de acesso e testes dos fluxos de cadastro e login."
+        ],
+        "heading": "Tecnologias e próximos passos",
+        "id": "tecnologias"
+      }
     ]
   },
   {
-    "slug": "rotelli-massas",
-    "title": "Rotelli Massas",
-    "category": "E-commerce",
-    "date": "Projeto de cliente",
+    "slug": "neroleague",
+    "title": "NeroLeague",
+    "category": "Aplicações",
+    "date": "Projeto autoral",
     "minutes": 0,
-    "description": "Vitrine digital para massas artesanais, com catálogo de produtos, carrinho persistente e pedido finalizado pelo WhatsApp.",
+    "description": "Aplicação complementar para League of Legends que acompanha o cliente do jogo e sincroniza dados com uma interface web em tempo real.",
     "sections": [
       {
         "heading": "Sobre o projeto",
         "id": "sobre-o-projeto",
         "paragraphs": [
-          "O Rotelli Massas apresenta uma marca de massas artesanais por meio de uma vitrine digital que coloca os produtos no centro da experiência. A página reúne apresentação da marca e acesso ao catálogo em uma navegação simples.",
-          "No catálogo, a pessoa escolhe os itens e monta o pedido em um carrinho que preserva sua seleção durante a navegação. Ao finalizar, o resumo segue para o WhatsApp, onde o atendimento pode continuar diretamente com a loja.",
-          "O fluxo conecta descoberta, escolha e contato sem exigir uma etapa de pagamento dentro do site. Assim, a marca mantém o atendimento pessoal e oferece um caminho claro para consultar e pedir os produtos."
+          "O NeroLeague conecta o cliente de League of Legends a uma interface aberta no navegador. O aplicativo acompanha os eventos do cliente local e disponibiliza informações da sessão por meio de um servidor na rede local.",
+          "A proposta é tornar os dados da partida mais acessíveis enquanto o jogo está aberto, sem interromper a experiência. A interface recebe atualizações em tempo real e mantém a comunicação restrita ao ambiente local do usuário.",
+          "A arquitetura reúne um aplicativo desktop, um serviço local e uma interface web. Essa divisão organiza a leitura do cliente, a distribuição dos eventos e a apresentação dos dados em cada camada do projeto."
         ]
       },
       {
         "heading": "Tecnologias e implementação",
         "id": "tecnologias",
         "paragraphs": [
-          "Construído com HTML, CSS e JavaScript. O catálogo e o carrinho são controlados no navegador, e a finalização prepara o pedido para envio pelo WhatsApp.",
-          "O layout responsivo mantém os produtos e as ações principais acessíveis em diferentes larguras de tela."
+          "O aplicativo desktop usa Electron, Node.js e TypeScript. O serviço local é construído com Express e Socket.IO, que transmite as atualizações entre o cliente do jogo e a interface.",
+          "A interface web utiliza React, Vite e TypeScript, com Tailwind CSS e Framer Motion para composição visual e transições."
+        ]
+      }
+    ],
+    "repository": "https://github.com/killxnov/neroleague"
+  },
+  {
+    "slug": "xsm",
+    "title": "XSM",
+    "category": "Aplicações",
+    "date": "Projeto autoral · Windows",
+    "minutes": 0,
+    "description": "Monitor de câmeras IP para Windows. Reúne transmissões RTSP da rede local em uma grade e permite ampliar uma câmera para acompanhar a imagem em detalhe.",
+    "sections": [
+      {
+        "heading": "Como funciona",
+        "id": "como-funciona",
+        "paragraphs": [
+          "No XSM, a pessoa cadastra suas câmeras e escolhe quantas colunas quer ver no monitor. Cada transmissão tem controles para pausar, reconectar e ampliar a imagem. O aplicativo guarda o tema, o número de colunas e o enquadramento para a próxima sessão.",
+          "Há três perfis de transmissão e três temas de interface: preto, grafite e claro. A interface e os ícones acompanham a instalação, então o monitor pode ser usado mesmo quando a rede das câmeras está sem acesso à internet."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "A interface desktop usa Electron. Um serviço local em Python com OpenCV decodifica cada transmissão e disponibiliza o quadro mais recente em JPEG. Quando a câmera produz imagens mais rápido do que a interface consegue exibir, o serviço descarta os quadros excedentes para evitar que o monitor acumule atraso.",
+          "A grade solicita imagens apenas das câmeras visíveis e interrompe os pedidos quando a janela está oculta ou o monitor está pausado. O instalador para Windows inclui o serviço Python e o OpenCV, de modo que a pessoa pode abrir o aplicativo sem instalar essas ferramentas à parte."
         ]
       }
     ]
@@ -161,7 +162,7 @@
     "slug": "maranata-auto-center",
     "title": "Maranata Auto Center",
     "category": "Sites",
-    "date": "Projeto de cliente",
+    "date": "Projeto de estudo",
     "url": "https://maranata-auto-center.vercel.app",
     "minutes": 0,
     "description": "Site institucional para oficina automotiva, estruturado para apresentar serviços, peças e informações de atendimento.",
@@ -183,13 +184,42 @@
           "A estrutura está preparada para receber o endereço e os canais oficiais da oficina quando forem definidos."
         ]
       }
-    ]
+    ],
+    "repository": "https://github.com/killxnov/Maranata-Auto-Center"
+  },
+  {
+    "slug": "rotelli-massas",
+    "title": "Rotelli Massas",
+    "category": "E-commerce",
+    "date": "Projeto de estudo",
+    "minutes": 0,
+    "description": "Vitrine digital para massas artesanais, com catálogo de produtos, carrinho persistente e pedido finalizado pelo WhatsApp.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "O Rotelli Massas apresenta uma marca de massas artesanais por meio de uma vitrine digital que coloca os produtos no centro da experiência. A página reúne apresentação da marca e acesso ao catálogo em uma navegação simples.",
+          "No catálogo, a pessoa escolhe os itens e monta o pedido em um carrinho que preserva sua seleção durante a navegação. Ao finalizar, o resumo segue para o WhatsApp, onde o atendimento pode continuar diretamente com a loja.",
+          "O fluxo conecta descoberta, escolha e contato sem exigir uma etapa de pagamento dentro do site. Assim, a marca mantém o atendimento pessoal e oferece um caminho claro para consultar e pedir os produtos."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "Construído com HTML, CSS e JavaScript. O catálogo e o carrinho são controlados no navegador, e a finalização prepara o pedido para envio pelo WhatsApp.",
+          "O layout responsivo mantém os produtos e as ações principais acessíveis em diferentes larguras de tela."
+        ]
+      }
+    ],
+    "repository": "https://github.com/killxnov/rotelli-massas"
   },
   {
     "slug": "cafeteria",
     "title": "Cafeteria",
     "category": "Sites",
-    "date": "Projeto de cliente",
+    "date": "Projeto de estudo",
     "minutes": 0,
     "description": "Landing page responsiva para cafeteria, com identidade acolhedora, apresentação dos produtos e navegação direta.",
     "sections": [
@@ -210,6 +240,7 @@
           "O projeto trabalha responsividade, hierarquia tipográfica e interações pontuais para criar uma experiência direta."
         ]
       }
-    ]
+    ],
+    "repository": "https://github.com/killxnov/cafeteria"
   }
 ]
