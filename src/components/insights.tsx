@@ -23,7 +23,15 @@ export function ArticleFeature({
           {article.category}
         </Link>
         <span>{article.date}</span>
-        <span>{article.minutes ? `${article.minutes} min` : "GitHub"}</span>
+        <span>
+          {article.minutes
+            ? `${article.minutes} min`
+            : article.url
+              ? article.url.replace(/^https?:\/\//, "").replace(/\/$/, "")
+              : article.repository
+                ? "GitHub"
+                : "Projeto"}
+        </span>
       </div>
       <Heading className="feature-title">
         <Link href={`/insights/${article.slug}`}>{article.title}</Link>

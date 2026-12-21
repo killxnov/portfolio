@@ -31,7 +31,6 @@ export default async function Page({
         <div className="editorial-meta mono">
           <Link href="/insights">Projetos</Link>
           <span>{article.date}</span>
-          <span>Projeto de cliente · GitHub</span>
           <Link href={`/insights/category/${categorySlug(article.category)}`}>
             {article.category}
           </Link>
@@ -39,10 +38,25 @@ export default async function Page({
         <div>
           <h1 className="editorial-title">{article.title}</h1>
           <p className="article-local-note">
-            Projeto de cliente · código-fonte e detalhes no GitHub.{" "}
-            <a href={`https://github.com/killxnov/${slug}`}>
-              Ver repositório ↗
-            </a>
+            {article.date}{" "}
+            {article.url && (
+              <>
+                ·{" "}
+                <a href={article.url} target="_blank" rel="noreferrer">
+                  Acessar projeto ↗
+                </a>{" "}
+              </>
+            )}
+            {article.repository && (
+              <a
+                href={article.repository}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Ver código-fonte de ${article.title} no GitHub`}
+              >
+                · GitHub ↗
+              </a>
+            )}
           </p>
         </div>
       </header>

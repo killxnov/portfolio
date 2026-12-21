@@ -75,9 +75,9 @@ const steps = [
   ],
 ];
 const featuredProjects = [
-  { letter: "A", name: "RBM Saneamento", slug: "rbm-saneamento", image: "/images/projects/rbm.webp" },
-  { letter: "B", name: "Maranata Auto Center", slug: "maranata-auto-center", image: "/images/projects/maranata.webp" },
-  { letter: "C", name: "Rotelli Massas", slug: "rotelli-massas", image: "/images/projects/rotelli.webp" },
+  { letter: "A", name: "dwya.lat", slug: "dwya", image: "/images/projects/dwya.png" },
+  { letter: "B", name: "RBM Saneamento", slug: "rbm-saneamento", image: "/images/projects/rbm.webp" },
+  { letter: "C", name: "Maranata Auto Center", slug: "maranata-auto-center", image: "/images/projects/maranata.webp" },
 ];
 export function SPVDiagram() {
   return (

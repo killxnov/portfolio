@@ -1,5 +1,55 @@
 [
   {
+    "slug": "dwya",
+    "title": "dwya.lat",
+    "category": "Produto digital",
+    "date": "Projeto autoral",
+    "url": "https://dwya.lat",
+    "repository": "https://github.com/killxnov/dwya",
+    "minutes": 0,
+    "image": "/images/projects/dwya.png",
+    "description": "Plataforma para criar perfis públicos por username e reunir identidade, biografia e links em uma página personalizada.",
+    "sections": [
+      {
+        "heading": "Sobre o projeto",
+        "id": "sobre-o-projeto",
+        "paragraphs": [
+          "dwya.lat é uma plataforma de perfis pessoais acessíveis por um endereço próprio baseado em username. Cada página reúne nome, foto, apresentação, localização, disponibilidade e uma coleção de links em uma experiência visual independente.",
+          "O projeto combina a página pública com uma área privada de edição. A pessoa configura o perfil e os links, acompanha uma prévia do resultado e publica as alterações quando estiver pronta. O rascunho permanece separado do conteúdo público até a publicação.",
+          "A estrutura foi pensada para funcionar como uma identidade digital compacta: um endereço fácil de compartilhar que concentra os principais canais e informações da pessoa."
+        ]
+      },
+      {
+        "heading": "Como funciona",
+        "id": "como-funciona",
+        "paragraphs": [
+          "Cada perfil publicado é aberto por username em uma rota própria. O servidor busca somente a versão pública do perfil e seus links visíveis; o rascunho e as configurações de edição ficam associados à conta proprietária.",
+          "Na área pessoal, o usuário edita os dados, adiciona ou remove links, altera a ordem, escolhe o destaque de um link e confere a prévia. Salvar mantém um rascunho privado; publicar aplica os dados ao perfil público.",
+          "O cadastro verifica a disponibilidade do username no servidor e exige confirmação por e-mail quando novos cadastros estão habilitados. O login aceita username ou e-mail."
+        ]
+      },
+      {
+        "heading": "Recursos do perfil",
+        "id": "recursos",
+        "paragraphs": [
+          "O perfil reúne avatar, nome, username, função, biografia, localização e indicador de disponibilidade. Os links podem usar ícones da biblioteca ou uma imagem própria, receber título e descrição, ser reordenados, ocultados ou destacados em um cartão de maior evidência.",
+          "A aparência pode usar tema claro ou escuro, cores próprias, imagem de fundo com enquadramentos separados para computador e celular, gradiente e acabamentos fosco, vidro ou metal líquido. Há efeitos opcionais de chuva, neve e partículas esféricas, com controles de quantidade, velocidade, tamanho e opacidade.",
+          "O painel também permite definir título, descrição e imagem de compartilhamento para os metadados da página."
+        ]
+      },
+      {
+        "heading": "Tecnologias e implementação",
+        "id": "tecnologias",
+        "paragraphs": [
+          "A interface foi construída com React 19 e Vite 6. O servidor Node.js usa Express 5 para páginas e APIs, e o Supabase fornece autenticação, Postgres e Storage na configuração de produção. As funções de API e as rotas do site são preparadas para execução na Vercel.",
+          "O fluxo separa leitura pública de operações autenticadas. Rascunhos são privados, as regras do banco restringem alterações ao proprietário e a publicação troca o rascunho pelo perfil público em uma operação controlada. As mutações verificam origem e token CSRF; a sessão fica em cookies protegidos e cifrados no servidor.",
+          "Os dados recebidos são validados com Zod. Imagens passam por validação e conversão para WebP no servidor antes de serem armazenadas. O fundo animado da página inicial é desenhado em WebGL, com pausa quando a aba fica oculta e respeito à preferência por movimento reduzido.",
+          "A interface inclui layout responsivo, navegação por teclado, estados de carregamento e erro, prévia do perfil e proteção para links externos. O repositório também contém testes de integração para autenticação, edição, publicação, perfis e imagens."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "neroleague",
     "title": "NeroLeague",
     "category": "Aplicações",
