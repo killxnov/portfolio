@@ -368,3 +368,23 @@
   mask-composite: exclude;
 }
 .edge-glow-card:hover { --edge-active: 1; }
+
+.project-demo {
+  margin: 40px 0 64px;
+}
+.project-demo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.project-demo figcaption {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.project-demo .text-link {
+  justify-self: start;
+}

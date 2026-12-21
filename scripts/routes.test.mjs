@@ -48,7 +48,7 @@ test("All local links resolve and all in-page anchors exist", async () => {
       const href = match[1].replaceAll("&amp;", "&");
       if (!href.startsWith("/") && !href.startsWith("#")) continue;
       const url = new URL(href, base + path);
-      if (url.pathname.startsWith("/fonts/")) {
+      if (url.pathname.startsWith("/fonts/") || url.pathname.startsWith("/images/projects/")) {
         assert.equal((await fetch(url)).status, 200, href);
         continue;
       }

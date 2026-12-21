@@ -47,7 +47,15 @@
           "A interface inclui layout responsivo, navegação por teclado, estados de carregamento e erro, prévia do perfil e proteção para links externos. O repositório também contém testes de integração para autenticação, edição, publicação, perfis e imagens."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "poster": "/images/projects/dwya-demo.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "Perfil fictício atualizado no dwya.",
+      "caption": "Demonstração local isolada do perfil público, acesso, edição e publicação.",
+      "animation": "/images/projects/dwya-demonstracao.gif"
+    }
   },
   {
     "slug": "rbm-saneamento",
@@ -76,7 +84,15 @@
         ]
       }
     ],
-    "repository": "https://github.com/killxnov/rbm-saneamento"
+    "repository": "https://github.com/killxnov/rbm-saneamento",
+    "demo": {
+      "poster": "/images/projects/rbm-saneamento-demo.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "Categorias de serviços de saneamento; esgoto, fossas e drenagem selecionado.",
+      "caption": "Demonstração de seleção de serviço, formulário e validação, sem envio de solicitações.",
+      "animation": "/images/projects/rbm-saneamento-demonstracao.gif"
+    }
   },
   {
     "slug": "rubem-do-saneamento",
@@ -97,7 +113,7 @@
       {
         "paragraphs": [
           "A arquitetura prevista utiliza Supabase para autenticação e persistência de dados, com JWS para assinatura e verificação de tokens.",
-          "As próximas etapas incluem validação das sessões, definição das permissões de acesso e testes dos fluxos de cadastro e login."
+          "As próximas etapas incluem a configuração do ambiente de teste, validação das sessões e permissões de acesso, proteção de rotas e testes dos fluxos de cadastro, login e encerramento de sessão."
         ],
         "heading": "Tecnologias e próximos passos",
         "id": "tecnologias"
@@ -130,7 +146,15 @@
         ]
       }
     ],
-    "repository": "https://github.com/killxnov/neroleague"
+    "repository": "https://github.com/killxnov/neroleague",
+    "demo": {
+      "poster": "/images/projects/neroleague-demo.webp",
+      "width": 390,
+      "height": 869,
+      "alt": "Tela móvel de lobby com jogadores de teste.",
+      "caption": "Capturas de testes locais da interface móvel, com dados simulados.",
+      "animation": "/images/projects/neroleague-demonstracao.gif"
+    }
   },
   {
     "slug": "xsm",
@@ -156,7 +180,15 @@
           "A grade solicita imagens apenas das câmeras visíveis e interrompe os pedidos quando a janela está oculta ou o monitor está pausado. O instalador para Windows inclui o serviço Python e o OpenCV, de modo que a pessoa pode abrir o aplicativo sem instalar essas ferramentas à parte."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "poster": "/images/projects/xsm-demo.webp",
+      "width": 1280,
+      "height": 810,
+      "alt": "Configurações do XSM com tema grafite e opções de vídeo.",
+      "caption": "Capturas de teste com a grade de câmeras e as opções de tema, qualidade e enquadramento.",
+      "animation": "/images/projects/xsm-demonstracao.gif"
+    }
   },
   {
     "slug": "maranata-auto-center",
@@ -185,7 +217,15 @@
         ]
       }
     ],
-    "repository": "https://github.com/killxnov/Maranata-Auto-Center"
+    "repository": "https://github.com/killxnov/Maranata-Auto-Center",
+    "demo": {
+      "poster": "/images/projects/maranata-auto-center-demo.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "Página inicial do estudo Maranata Auto Center.",
+      "caption": "Capturas locais da navegação pelo site institucional, serviços, peças e contato.",
+      "animation": "/images/projects/maranata-auto-center-demonstracao.gif"
+    }
   },
   {
     "slug": "rotelli-massas",
@@ -213,7 +253,15 @@
         ]
       }
     ],
-    "repository": "https://github.com/killxnov/rotelli-massas"
+    "repository": "https://github.com/killxnov/rotelli-massas",
+    "demo": {
+      "poster": "/images/projects/rotelli-massas-demo.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "Modal de seleção de recheio no catálogo Rotelli.",
+      "caption": "Fluxo do catálogo e carrinho em teste local, sem finalizar pedido.",
+      "animation": "/images/projects/rotelli-massas-demonstracao.gif"
+    }
   },
   {
     "slug": "cafeteria",
@@ -221,7 +269,7 @@
     "category": "Sites",
     "date": "Projeto de estudo",
     "minutes": 0,
-    "description": "Landing page responsiva para cafeteria, com identidade acolhedora, apresentação dos produtos e navegação direta.",
+    "description": "Landing page responsiva para cafeteria, com apresentação da marca, cardápio e carrinho interativo.",
     "sections": [
       {
         "heading": "Sobre o projeto",
@@ -237,10 +285,19 @@
         "id": "tecnologias",
         "paragraphs": [
           "Implementado com HTML, CSS e JavaScript, usando estrutura leve e componentes visuais próprios.",
-          "O projeto trabalha responsividade, hierarquia tipográfica e interações pontuais para criar uma experiência direta."
+          "O projeto trabalha responsividade, hierarquia tipográfica e interações pontuais para criar uma experiência direta.",
+          "O carrinho permite adicionar produtos, atualizar quantidades, calcular o total e preparar o pedido pelo WhatsApp."
         ]
       }
     ],
-    "repository": "https://github.com/killxnov/cafeteria"
+    "repository": "https://github.com/killxnov/cafeteria",
+    "demo": {
+      "poster": "/images/projects/cafeteria-demo.webp",
+      "width": 1280,
+      "height": 800,
+      "alt": "Página inicial do projeto Cafeteria.",
+      "caption": "Navegação pelo cardápio e seleção no carrinho em teste local, sem finalizar pedido.",
+      "animation": "/images/projects/cafeteria-demonstracao.gif"
+    }
   }
 ]

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import { articles, ArticleIndex, categorySlug } from "@/components/insights";
 import { TextLink } from "@/components/ui";
@@ -72,6 +73,30 @@ export default async function Page({
           </nav>
           <div className="editorial-content">
             <p className="editorial-intro">{article.description}</p>
+            {article.demo && (
+              <figure className="project-demo">
+                <Image
+                  src={article.demo.poster}
+                  width={article.demo.width}
+                  height={article.demo.height}
+                  alt={article.demo.alt}
+                  sizes="(max-width: 600px) 100vw, 760px"
+                />
+                <figcaption>
+                  <p className="body-copy">{article.demo.caption}</p>
+                  {article.demo.animation && (
+                    <a
+                      className="text-link"
+                      href={article.demo.animation}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Ver demonstração (GIF) <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </figcaption>
+              </figure>
+            )}
             {article.sections.map((s) => (
               <section key={s.id} className="article-section" id={s.id}>
                 <h2>{s.heading}</h2>
