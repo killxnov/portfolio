@@ -132,7 +132,7 @@ export function SPVDiagram() {
 }
 export function Home() {
   const argument =
-    "Análise e Desenvolvimento de Sistemas e Mobile Full Stack — PUCRS Online.";
+    "Cursando Análise e Desenvolvimento de Sistemas (ADS) e Mobile Full Stack — PUCRS Online.";
   return (
     <>
       <div id="top" />
@@ -142,7 +142,7 @@ export function Home() {
         number="01"
         title="Sobre mim"
         statement="Sou Daniel Batista dos Santos, tenho 22 anos e moro em Viamão, no Rio Grande do Sul."
-        body="Minha trajetória pessoal e profissional está ligada à tecnologia e à vontade de seguir aprendendo. Neste portfólio, compartilho alguns projetos que desenvolvi e a formação que faz parte do meu percurso."
+        body="Atualmente curso Análise e Desenvolvimento de Sistemas (ADS) pela PUCRS Online. Desenvolvo projetos web e aplicações enquanto aprofundo meus conhecimentos em interfaces, APIs, autenticação e bancos de dados."
         bordered={false}
       >
         <SpecGrid

@@ -24,7 +24,7 @@
         "id": "como-funciona",
         "paragraphs": [
           "Cada perfil publicado é aberto por username em uma rota própria. O servidor busca somente a versão pública do perfil e seus links visíveis; o rascunho e as configurações de edição ficam associados à conta proprietária.",
-          "Na área pessoal, o usuário edita os dados, adiciona ou remove links, altera a ordem, escolhe o destaque de um link e confere a prévia. Salvar mantém um rascunho privado; publicar aplica os dados ao perfil público.",
+          "Na área pessoal, o usuário edita os dados, adiciona ou remove links, altera a ordem e personaliza a apresentação. A barra de ações aparece quando existem alterações pendentes. Ao salvar, o editor envia o rascunho e confirma a publicação antes de indicar que as alterações foram aplicadas ao perfil público.",
           "O cadastro verifica a disponibilidade do username no servidor e exige confirmação por e-mail quando novos cadastros estão habilitados. O login aceita username ou e-mail."
         ]
       },
