@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { EdgeGlow } from "./edge-glow";
 export function Arrow({
   direction = "right",
 }: {
@@ -121,7 +120,7 @@ export function SpecGrid({
   return (
     <dl className="spec-grid full">
       {items.map((item, i) => (
-        <EdgeGlow className="spec" key={item.label}>
+        <div className="spec" key={item.label}>
           <dt className="mono">
             <span>{String(i + 1).padStart(2, "0")}</span>
             {item.label}
@@ -139,7 +138,7 @@ export function SpecGrid({
               </div>
             ) : <p className="body-copy">{item.body}</p>}
           </dd>
-        </EdgeGlow>
+        </div>
       ))}
     </dl>
   );

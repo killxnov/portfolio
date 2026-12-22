@@ -2,6 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { Section, SpecGrid, TextLink } from "./ui";
 import { ArticleFeature, ArticleIndex } from "./insights";
+import { EdgeGlow } from "./edge-glow";
+
 export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-heading">
@@ -136,6 +138,7 @@ export function Home() {
   return (
     <>
       <div id="top" />
+      <EdgeGlow />
       <Hero />
       <Section
         id="what-we-do"

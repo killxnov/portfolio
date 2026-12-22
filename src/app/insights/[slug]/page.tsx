@@ -43,20 +43,24 @@ export default async function Page({
             {article.url && (
               <>
                 ·{" "}
-                <a href={article.url} target="_blank" rel="noreferrer">
+                <a className="progress-link" href={article.url} target="_blank" rel="noreferrer">
                   Acessar projeto ↗
                 </a>{" "}
               </>
             )}
             {article.repository && (
-              <a
-                href={article.repository}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`Ver código-fonte de ${article.title} no GitHub`}
-              >
-                · GitHub ↗
-              </a>
+              <>
+                ·{" "}
+                <a
+                  className="progress-link"
+                  href={article.repository}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Ver código-fonte de ${article.title} no GitHub`}
+                >
+                  GitHub ↗
+                </a>
+              </>
             )}
           </p>
         </div>
@@ -66,7 +70,7 @@ export default async function Page({
           <nav className="toc mono" aria-label="Conteúdo do projeto">
             <p>Neste projeto</p>
             {article.sections.map((s, i) => (
-              <a key={s.id} href={`#${s.id}`}>
+              <a className="progress-link" key={s.id} href={`#${s.id}`}>
                 {String(i + 1).padStart(2, "0")} &nbsp; {s.heading}
               </a>
             ))}
