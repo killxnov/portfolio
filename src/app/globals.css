@@ -48,7 +48,7 @@
   opacity: .42;
 }
 
-.section-label, .spec dt, .spv-steps .mono, .contact-routes h3 {
+.section-label, .spec dt, .spv-steps .mono {
   font-size: clamp(1rem, .9rem + .5vw, 1.375rem);
 }
 
@@ -125,13 +125,13 @@
   stroke-linejoin: round;
   display: block;
 }
-.hero-socials {
+.social-links {
   width: auto;
   display: flex;
   gap: 10px;
   align-items: center;
 }
-.hero-socials a {
+.social-links a {
   width: 38px;
   height: 38px;
   display: grid;
@@ -141,21 +141,17 @@
   color: var(--secondary);
   transition: color .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease);
 }
-.hero-socials a:hover,
-.hero-socials a:focus-visible {
+.social-links a:hover,
+.social-links a:focus-visible {
   color: var(--accent);
   border-color: var(--accent);
   transform: translateY(-2px);
 }
-.hero-socials svg {
-  width: 17px;
-  height: 17px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+.social-links svg, .contact-email-icon svg {
+  width: 18px;
+  height: 18px;
 }
+
 .technology-list {
   display: flex;
   flex-wrap: wrap;
@@ -387,4 +383,31 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .progress-link::after { transition: none; }
+}
+
+.tool-icon { width: 18px; height: 18px; flex: none; }
+.social-links { flex-wrap: wrap; }
+.contact-routes .contact-title { margin-bottom: 24px; }
+.contact-routes .social-links, .contact-email-icon { margin-top: 24px; }
+.contact-email-icon {
+  display: inline-grid; place-items: center; width: 38px; height: 38px;
+  color: var(--accent); border: 1px solid var(--line); border-radius: 50%;
+}
+.contact-email-icon:hover { border-color: currentColor; }
+.article-local-note .progress-link {
+  color: var(--accent); display: inline-flex; align-items: center; gap: .4em;
+  font-size: .875rem;
+}
+.project-index a[aria-current="location"] { color: var(--accent); }
+.project-index a[aria-current="location"]::after {
+  transform: scaleX(var(--read, 0)); transition: none;
+}
+@media (max-width: 600px) {
+  .project-index {
+    position: sticky; top: 72px; z-index: 5; background: var(--bg);
+    padding-block: 8px;
+  }
+  .project-index p { margin-bottom: 6px; }
+  .project-index > div { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+  .project-index a { margin-bottom: 3px; }
 }

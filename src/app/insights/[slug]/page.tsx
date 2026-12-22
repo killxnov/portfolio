@@ -1,3 +1,5 @@
+import { ProjectIndex } from "@/components/project-index";
+import { FaArrowUpRightFromSquare, FaGithub } from "react-icons/fa6";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -44,7 +46,7 @@ export default async function Page({
               <>
                 ·{" "}
                 <a className="progress-link" href={article.url} target="_blank" rel="noreferrer">
-                  Acessar projeto ↗
+                  <FaArrowUpRightFromSquare aria-hidden="true" /> Acessar projeto
                 </a>{" "}
               </>
             )}
@@ -58,7 +60,7 @@ export default async function Page({
                   rel="noreferrer"
                   aria-label={`Ver código-fonte de ${article.title} no GitHub`}
                 >
-                  GitHub ↗
+                  <FaGithub aria-hidden="true" /> GitHub
                 </a>
               </>
             )}
@@ -67,14 +69,7 @@ export default async function Page({
       </header>
       <div className="editorial-body">
         <div className="editorial-row">
-          <nav className="toc mono" aria-label="Conteúdo do projeto">
-            <p>Neste projeto</p>
-            {article.sections.map((s, i) => (
-              <a className="progress-link" key={s.id} href={`#${s.id}`}>
-                {String(i + 1).padStart(2, "0")} &nbsp; {s.heading}
-              </a>
-            ))}
-          </nav>
+          <ProjectIndex sections={article.sections.map(({ id, heading }) => ({ id, heading }))} />
           <div className="editorial-content">
             <p className="editorial-intro">{article.description}</p>
             {article.demo && (

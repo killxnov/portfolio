@@ -1,5 +1,14 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import type { IconType } from "react-icons";
+import { SiGit, SiGithub, SiSupabase, SiVercel } from "react-icons/si";
+import { TbApi, TbBrandOpenai, TbTerminal2 } from "react-icons/tb";
+
+const toolIcons: Record<string, IconType> = {
+  Git: SiGit, GitHub: SiGithub, Supabase: SiSupabase, APIs: TbApi,
+  Vercel: SiVercel, ChatGPT: TbBrandOpenai, Codex: TbTerminal2,
+};
 export function Arrow({
   direction = "right",
 }: {
@@ -129,12 +138,18 @@ export function SpecGrid({
             <p className="spec-title">{item.title}</p>
             {item.technologies ? (
               <div className="technology-list" aria-label={`Tecnologias de ${item.label}`}>
-                {item.technologies.map((technology) => (
-                  <span className="technology-item" key={technology}>
-                    <img className="technology-icon" src={`/icons/${technologyIcons[technology]}.svg`} alt="" aria-hidden="true" />
-                    {technology}
-                  </span>
-                ))}
+                {item.technologies.map((technology) => {
+                  const Icon = toolIcons[technology];
+                  return (
+                    <span className="technology-item" key={technology}>
+                      {Icon ? <Icon className="tool-icon" aria-hidden="true" /> : (
+                        <Image className="technology-icon" src={`/icons/${technologyIcons[technology]}.svg`}
+                          width={18} height={18} alt="" />
+                      )}
+                      {technology}
+                    </span>
+                  );
+                })}
               </div>
             ) : <p className="body-copy">{item.body}</p>}
           </dd>

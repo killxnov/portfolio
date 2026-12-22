@@ -1,3 +1,5 @@
+import { SocialLinks } from "./social-links";
+import { FaEnvelope } from "react-icons/fa6";
 import Link from "next/link";
 import Image from "next/image";
 import { Section, SpecGrid, TextLink } from "./ui";
@@ -28,17 +30,7 @@ export function Hero() {
         </div>
         <span className="sr-only">Front-end, back-end, React, Next.js, TypeScript, Node.js, APIs e interfaces.</span>
       </div>
-      <nav className="hero-notes hero-socials" aria-label="Redes sociais">
-        <a href="https://github.com/killxnov" target="_blank" rel="noreferrer" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.3 15 3.1a13.4 13.4 0 0 0-7 0C5.5 1.3 4.3 1.6 4.3 1.6a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.1 6.4 6.1 6.7a3.4 3.4 0 0 0-.9 2.6V22" /></svg>
-        </a>
-        <a href="https://www.instagram.com/blxodied/" target="_blank" rel="noreferrer" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/bdans/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.01M10 19v-6a4 4 0 0 1 8 0v6M10 9v10" /></svg>
-        </a>
-      </nav>
+      <SocialLinks className="hero-notes" />
     </section>
   );
 }
@@ -89,9 +81,6 @@ export function SPVDiagram() {
       aria-label="Meu processo: entender o contexto, desenvolver uma solução clara e prepará-la para uso real."
     >
       <div className="spv-pin">
-        <div className="spv-manager mono">
-          Daniel Batista <span>Desenvolvedor</span>
-        </div>
         <div className="spv-art">
           {featuredProjects.map((project) => (
             <Link
@@ -166,6 +155,7 @@ export function Home() {
               label: "Ferramentas",
               title: "Ecossistema de desenvolvimento",
               body: "Git · GitHub · Supabase · APIs · Vercel · ChatGPT e Codex",
+              technologies: ["Git", "GitHub", "Supabase", "APIs", "Vercel", "ChatGPT", "Codex"],
             },
           ]}
         />
@@ -220,25 +210,19 @@ export function Home() {
       <Section id="work-with-us" number="05" title="Entre em contato">
         <div className="contact-routes full">
           <div>
-            <h3 className="mono">Vamos conversar</h3>
-            <p className="contact-title">Tem um projeto em mente?</p>
+            <h3 className="contact-title">Tem um projeto em mente?</h3>
             <p className="body-copy">
               Tem uma ideia ou oportunidade? Me conte o que você está criando.
             </p>
-            <TextLink href="mailto:danielbatistads89@gmail.com">
-              Enviar e-mail
-            </TextLink>
+            <a className="contact-email-icon" href="mailto:danielbatistads89@gmail.com" aria-label="Enviar e-mail" title="Enviar e-mail"><FaEnvelope aria-hidden="true" /></a>
           </div>
           <div>
-            <h3 className="mono">Contato direto</h3>
-            <p className="contact-title">Vamos nos conectar?</p>
+            <h3 className="contact-title">Vamos nos conectar?</h3>
             <p className="body-copy">
               Prefere conversar direto? Estou disponível por e-mail, redes sociais ou WhatsApp.
               
             </p>
-            <Link className="text-link" href="https://wa.me/5551995225470" target="_blank">
-              WhatsApp · (51) 99522-5470 <span>→</span>
-            </Link>
+            <SocialLinks includeEmail={false} />
           </div>
         </div>
       </Section>

@@ -1,5 +1,6 @@
 "use client";
 
+import { SocialLinks } from "./social-links";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -239,22 +240,13 @@ export function Footer() {
         <div className="footer-top">
           <div>
             <p className="footer-tagline">Desenvolvimento web com atenção a cada detalhe.</p>
-            <a className="footer-email" href="mailto:danielbatistads89@gmail.com">
-              danielbatistads89@gmail.com <Arrow direction="diagonal" />
-            </a>
-            <a className="footer-phone" href="https://wa.me/5551995225470">
-              (51) 99522-5470 <Arrow direction="diagonal" />
-            </a>
+
           </div>
         </div>
         <div className="footer-wordmark" aria-hidden="true">daniel</div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Daniel Batista dos Santos</p>
-          <nav aria-label="Redes sociais">
-            <a href="https://github.com/killxnov" target="_blank" rel="noreferrer" className="footer-social"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.82.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" /></svg>GitHub</a>
-            <a href="https://www.instagram.com/blxodied/" target="_blank" rel="noreferrer" className="footer-social"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></svg>Instagram</a>
-            <a href="https://www.linkedin.com/in/bdans/" target="_blank" rel="noreferrer" className="footer-social"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.01M10 19v-6a4 4 0 0 1 8 0v6M10 9v10" /></svg>LinkedIn</a>
-          </nav>
+          <SocialLinks />
           <ThemeSwitch />
           <a href="#top" className="back-top mono">
             Voltar ao topo <Arrow direction="up" />
