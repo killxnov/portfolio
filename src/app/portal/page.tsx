@@ -2,7 +2,7 @@ import { TextLink } from "@/components/ui";
 export const metadata = { title: "Contato" };
 export default function Page() {
   return (
-    <div className="container portal-demo" id="top">
+    <div className="container portal-demo" id="topo">
       <p className="mono">Contato</p>
       <h1>Vamos conversar.</h1>
       <p className="body-copy">Daniel Batista dos Santos · Desenvolvedor de Viamão, RS.</p>

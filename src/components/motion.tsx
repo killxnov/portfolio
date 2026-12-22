@@ -4,6 +4,21 @@ import { usePathname } from "next/navigation";
 export function Motion() {
   const pathname = usePathname();
   useEffect(() => {
+    function resolveLegacyAnchor() {
+      if (pathname !== "/") return;
+      const aliases: Record<string, string> = {
+        "what-we-do": "sobre-mim", philosophy: "formacao",
+        "how-we-invest": "como-trabalho", insights: "projetos",
+        "work-with-us": "contato", top: "topo",
+      };
+      const id = aliases[location.hash.slice(1)];
+      const section = id && document.getElementById(id);
+      if (!section) return;
+      history.replaceState(history.state, "", location.pathname + location.search + "#" + id);
+      section.scrollIntoView({ behavior: "instant" });
+    }
+    resolveLegacyAnchor();
+    window.addEventListener("hashchange", resolveLegacyAnchor);
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
     let frame = 0;
     const reveals = Array.from(
@@ -37,10 +52,10 @@ export function Motion() {
       }
       if (pathname === "/") {
         const sections = [
-          "what-we-do",
-          "philosophy",
-          "how-we-invest",
-          "insights",
+          "sobre-mim",
+          "formacao",
+          "como-trabalho",
+          "projetos",
         ];
         let active = "";
         for (const id of sections) {
@@ -54,7 +69,7 @@ export function Motion() {
             a.dataset.active = String(
               active !== "" &&
                 (a.hash === `#${active}` ||
-                  (active === "insights" && a.pathname === "/insights")),
+                  (active === "projetos" && a.pathname === "/insights")),
             );
           });
       }
@@ -114,6 +129,7 @@ export function Motion() {
     reduced.addEventListener("change", queue);
     queue();
     return () => {
+      window.removeEventListener("hashchange", resolveLegacyAnchor);
       observer.disconnect();
       cancelAnimationFrame(frame);
       removeEventListener("scroll", queue);

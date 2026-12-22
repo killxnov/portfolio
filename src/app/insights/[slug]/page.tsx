@@ -29,7 +29,7 @@ export default async function Page({
   const next = articles[(articles.indexOf(article) + 1) % articles.length];
   return (
     <article>
-      <div id="top" />
+      <div id="topo" />
       <header className="editorial-hero">
         <div className="editorial-meta mono">
           <Link href="/insights">Projetos</Link>

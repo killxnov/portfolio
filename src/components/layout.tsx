@@ -7,10 +7,10 @@ import { useEffect, useRef, useState } from "react";
 import { Arrow, Mark } from "./ui";
 
 const primary = [
-  ["Sobre mim", "/#what-we-do"],
-  ["Formação", "/#philosophy"],
-  ["Como trabalho", "/#how-we-invest"],
-  ["Projetos", "/#insights"],
+  ["Sobre mim", "/#sobre-mim"],
+  ["Formação", "/#formacao"],
+  ["Como trabalho", "/#como-trabalho"],
+  ["Projetos", "/#projetos"],
 ];
 
 export function Header() {
@@ -83,7 +83,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Link className="portal-link" href="/#work-with-us">
+        <Link className="portal-link" href="/#contato">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
             <circle cx="12" cy="8" r="3.25" />
             <path d="M5.5 20c.5-3.4 2.7-5.2 6.5-5.2s6 1.8 6.5 5.2" />
@@ -126,7 +126,7 @@ export function Header() {
           ))}
         </nav>
         <div className="menu-secondary">
-          <Link onClick={close} href="/#how-we-invest">Tecnologias</Link>
+          <Link onClick={close} href="/#tecnologias">Tecnologias</Link>
           <a onClick={close} href="mailto:danielbatistads89@gmail.com">E-mail</a>
           <a onClick={close} href="https://github.com/killxnov" target="_blank" rel="noreferrer">GitHub</a>
           <button aria-expanded={legal} onClick={() => setLegal(!legal)}>Mais</button>
@@ -138,7 +138,7 @@ export function Header() {
             </div>
           )}
         </div>
-        <Link className="menu-portal" onClick={close} href="/#work-with-us">
+        <Link className="menu-portal" onClick={close} href="/#contato">
           Contato <span aria-hidden="true">→</span>
         </Link>
       </div>
@@ -248,7 +248,7 @@ export function Footer() {
           <p>© {new Date().getFullYear()} Daniel Batista dos Santos</p>
           <SocialLinks />
           <ThemeSwitch />
-          <a href="#top" className="back-top mono">
+          <a href="#topo" className="back-top mono">
             Voltar ao topo <Arrow direction="up" />
           </a>
         </div>

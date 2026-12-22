@@ -127,7 +127,7 @@ export function SpecGrid({
     Python: "python",
   };
   return (
-    <dl className="spec-grid full">
+    <dl id="tecnologias" className="spec-grid full">
       {items.map((item, i) => (
         <div className="spec" key={item.label}>
           <dt className="mono">

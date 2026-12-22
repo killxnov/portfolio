@@ -126,11 +126,11 @@ export function Home() {
     "Cursando Análise e Desenvolvimento de Sistemas (ADS) e Mobile Full Stack — PUCRS Online.";
   return (
     <>
-      <div id="top" />
+      <div id="topo" />
       <EdgeGlow />
       <Hero />
       <Section
-        id="what-we-do"
+        id="sobre-mim"
         number="01"
         title="Sobre mim"
         statement="Sou Daniel Batista dos Santos, tenho 22 anos e moro em Viamão, no Rio Grande do Sul."
@@ -162,7 +162,7 @@ export function Home() {
       </Section>
       <Gallery />
       <Section
-        id="philosophy"
+        id="formacao"
         number="02"
         title="Formação"
         bordered={false}
@@ -178,7 +178,7 @@ export function Home() {
       </Section>
       <section
         className="section section--bordered investment"
-        id="how-we-invest"
+        id="como-trabalho"
       >
         <div className="container section-grid">
           <h2 className="section-label mono">
@@ -198,7 +198,7 @@ export function Home() {
         </div>
         <SPVDiagram />
       </section>
-      <Section id="insights" number="04" title="Projetos">
+      <Section id="projetos" number="04" title="Projetos">
         <div className="section-content">
           <ArticleFeature />
           <ArticleIndex limit={5} preview />
@@ -207,7 +207,7 @@ export function Home() {
           </div>
         </div>
       </Section>
-      <Section id="work-with-us" number="05" title="Entre em contato">
+      <Section id="contato" number="05" title="Entre em contato">
         <div className="contact-routes full">
           <div>
             <h3 className="contact-title">Tem um projeto em mente?</h3>
